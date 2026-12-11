@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "toms_wireless_plus:block/extract_reader"
+    }
+  }
+}

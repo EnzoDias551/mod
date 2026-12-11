@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "PCP",
+    "CEC",
+    "PCP"
+  ],
+  "key": {
+    "P": "minecraft:ender_pearl",
+    "C": "toms_storage:inventory_cable",
+    "E": "minecraft:ender_eye"
+  },
+  "result": {
+    "id": "toms_wireless_plus:quantum_bridge",
+    "count": 2
+  }
+}

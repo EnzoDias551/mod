@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "toms_wireless_plus",
+  "version": "1.6.0",
+  "name": "Tom's Wireless Plus",
+  "description": "Terminais sem fio de longo alcance para o Tom's Simple Storage",
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["br.enzo.wirelessplus.WirelessPlus"],
+    "client": ["br.enzo.wirelessplus.client.WirelessPlusClient"]
+  },
+  "mixins": ["toms_wireless_plus.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": ">=26.3 <26.4",
+    "java": ">=25",
+    "fabric-api": "*",
+    "toms_storage": ">=2.12.0"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "toms_storage:inventory_cable",
+    "minecraft:hopper",
+    "minecraft:comparator"
+  ],
+  "result": {
+    "id": "toms_wireless_plus:extract_reader",
+    "count": 1
+  }
+}

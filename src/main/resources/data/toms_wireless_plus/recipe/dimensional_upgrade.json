@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "SES",
+    "DND",
+    "SES"
+  ],
+  "key": {
+    "S": "minecraft:echo_shard",
+    "E": "minecraft:ender_eye",
+    "D": "minecraft:diamond",
+    "N": "minecraft:nether_star"
+  },
+  "result": {
+    "id": "toms_wireless_plus:dimensional_upgrade"
+  }
+}
