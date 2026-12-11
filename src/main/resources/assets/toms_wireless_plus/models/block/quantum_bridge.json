@@ -1,6 +1,0 @@
-{
-  "parent": "minecraft:block/cube_all",
-  "textures": {
-    "all": "toms_wireless_plus:block/quantum_bridge"
-  }
-}

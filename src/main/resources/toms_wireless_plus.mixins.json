@@ -1,7 +1,0 @@
-{
-  "required": true,
-  "package": "br.enzo.wirelessplus.mixin",
-  "compatibilityLevel": "JAVA_25",
-  "mixins": ["StorageTerminalBlockEntityMixin", "StorageTerminalMenuMixin"],
-  "injectors": { "defaultRequire": 1 }
-}
