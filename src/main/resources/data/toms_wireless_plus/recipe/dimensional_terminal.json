@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": ["CSC", "NTN", "CSC"],
+  "key": {
+    "C": "minecraft:end_crystal",
+    "S": "minecraft:echo_shard",
+    "N": "minecraft:nether_star",
+    "T": "toms_wireless_plus:overworld_terminal"
+  },
+  "result": { "id": "toms_wireless_plus:dimensional_terminal" }
+}

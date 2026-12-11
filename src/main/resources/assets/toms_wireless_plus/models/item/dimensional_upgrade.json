@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "toms_wireless_plus:item/dimensional_upgrade"
+  }
+}

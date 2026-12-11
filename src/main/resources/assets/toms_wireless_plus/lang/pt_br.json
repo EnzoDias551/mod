@@ -1,0 +1,13 @@
+{
+  "item.toms_wireless_plus.overworld_terminal": "Controle do Overworld",
+  "item.toms_wireless_plus.dimensional_terminal": "Controle Dimensional",
+  "tooltip.toms_wireless_plus.overworld": "Alcance: todo o Overworld",
+  "tooltip.toms_wireless_plus.dimensional": "Alcance: todas as dimensões",
+  "chat.toms_wireless_plus.overworld_only": "Este controle só funciona no Overworld",
+  "block.toms_wireless_plus.crafter": "Crafter",
+  "item.toms_wireless_plus.pattern": "Padrão",
+  "itemGroup.toms_wireless_plus.tab": "Tom's Wireless Plus",
+  "block.toms_wireless_plus.quantum_bridge": "Ponte Quântica",
+  "item.toms_wireless_plus.quantum_linker": "Vinculador Quântico",
+  "item.toms_wireless_plus.dimensional_upgrade": "Upgrade Dimensional"
+}

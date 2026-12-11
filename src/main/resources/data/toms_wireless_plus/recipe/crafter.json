@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "PTP",
+    "CRC",
+    "PCP"
+  ],
+  "key": {
+    "P": "#minecraft:planks",
+    "T": "minecraft:crafting_table",
+    "C": "toms_storage:inventory_cable",
+    "R": "minecraft:redstone_block"
+  },
+  "result": {
+    "id": "toms_wireless_plus:crafter"
+  }
+}
