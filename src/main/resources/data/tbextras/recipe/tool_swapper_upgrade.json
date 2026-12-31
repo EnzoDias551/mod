@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "S": "minecraft:iron_sword",
+    "B": "travelersbackpack:blank_upgrade",
+    "P": "minecraft:iron_pickaxe",
+    "R": "#c:dusts/redstone"
+  },
+  "pattern": [
+    "SBP",
+    " R "
+  ],
+  "result": {
+    "id": "tbextras:tool_swapper_upgrade"
+  }
+}

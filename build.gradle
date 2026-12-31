@@ -1,0 +1,15 @@
+plugins {
+    id 'net.fabricmc.fabric-loom' version '1.19-SNAPSHOT'
+}
+
+version = '0.2.0+26.3'
+group = 'br.enzo'
+
+dependencies {
+    minecraft 'com.mojang:minecraft:26.3'
+    implementation 'net.fabricmc:fabric-loader:0.19.5'
+    implementation 'net.fabricmc.fabric-api:fabric-api:0.167.0+26.3'
+    compileOnly files('libs/travelersbackpack-fabric-26.3-11.4.8.jar')
+}
+
+tasks.withType(JavaCompile).configureEach { options.release = 25 }

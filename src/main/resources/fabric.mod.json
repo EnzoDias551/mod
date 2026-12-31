@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "tbextras",
+  "version": "0.2.0",
+  "name": "Traveler's Backpack Extras",
+  "description": "Upgrades extras para o Traveler's Backpack: compactar, reabastecer, depositar e troca automatica de ferramenta",
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["br.enzo.tbextras.TbExtras"]
+  },
+  "mixins": ["tbextras.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": ">=26.3 <26.4",
+    "java": ">=25",
+    "fabric-api": ">=0.167.0",
+    "travelersbackpack": "11.4.8"
+  }
+}

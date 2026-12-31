@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "H": "minecraft:hopper",
+    "B": "travelersbackpack:blank_upgrade",
+    "R": "#c:dusts/redstone"
+  },
+  "pattern": [
+    " H ",
+    "RBR"
+  ],
+  "result": {
+    "id": "tbextras:restock_upgrade"
+  }
+}

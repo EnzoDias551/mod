@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "M": "minecraft:iron_block",
+    "C": "travelersbackpack:blank_upgrade"
+  },
+  "pattern": [
+    " M ",
+    "MCM",
+    " M "
+  ],
+  "result": {
+    "id": "tbextras:stack_upgrade_x2"
+  }
+}

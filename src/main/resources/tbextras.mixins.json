@@ -1,0 +1,17 @@
+{
+  "required": true,
+  "package": "br.enzo.tbextras.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "mixins": [
+    "BackpackBaseMenuMixin",
+    "BackpackWrapperMixin",
+    "ContainerContentsHelperMixin",
+    "ContainerSorterMixin",
+    "ItemStackHandlerMixin",
+    "ServerActionsMixin",
+    "SlotItemHandlerMixin",
+    "UpgradeSlotMixin"
+  ],
+  "client": ["TooltipMixin"],
+  "injectors": { "defaultRequire": 1 }
+}

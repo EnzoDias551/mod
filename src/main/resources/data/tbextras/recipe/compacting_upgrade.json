@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "P": "minecraft:piston",
+    "B": "travelersbackpack:blank_upgrade",
+    "R": "#c:dusts/redstone"
+  },
+  "pattern": [
+    "PBP",
+    " R "
+  ],
+  "result": {
+    "id": "tbextras:compacting_upgrade"
+  }
+}
